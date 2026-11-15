@@ -2,7 +2,7 @@ It turns out that I have a NVME disk that shares the PCIEX lane with my GPU, thu
 After fumbling about with HWinfo, GPU-Z, msinfo and disk manager to find out which drive is that, in order to move it, I set out to fix the situation.
 
 
-Thus I give you **nvmeinfo**:
+Thus, I give you **nvmeinfo**:
 
 # NVMe Slot Info
 
