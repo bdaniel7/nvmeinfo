@@ -1,4 +1,4 @@
-It turns out that I have a NVME disk that shares the PCIEX lane with my GPU, thus halving the card's bandwidth.
+It turns out that I have an NVMe disk that shares the PCIE lanes with my GPU, thus halving the card's bandwidth.
 After fumbling about with HWinfo, GPU-Z, msinfo and disk manager to find out which drive is that, in order to move it, I set out to fix the situation.
 
 
